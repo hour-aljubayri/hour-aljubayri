@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hour Mohammed
+**Data Analyst** | Power BI | SQL | Python | Data Visualization
 
-<!--
-**Hour477/Hour477** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build dashboards and reports that turn raw data into clear insights for decision-making. Computer Science graduate with honors, focused on accurate analysis and clean, readable visuals.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Core Skills
+
+| Area | Tools |
+|------|-------|
+| Business Intelligence | Power BI, DAX, Data Modeling |
+| Data Analysis | Excel, SQL, Python |
+| Visualization | Dashboard Design, KPI Reporting |
+
+### Education
+Bachelor of Computer Science, Umm Al-Qura University
+
+Graduated with honors (Excellent)
+
+### Featured Projects
+
+See the pinned repositories above for dashboards and analysis projects.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/hour-mohammed)
