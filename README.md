@@ -1,14 +1,14 @@
 # Hour Aljubayri
-Data Analyst | Power BI | SQL | Python | Data Visualization
+**Data Analyst | Power BI | SQL | Python | Data Visualization
 
 I build dashboards and reports that turn raw data into clear insights for decision-making. Computer Science graduate with honors, focused on accurate analysis and clean, readable visuals.
 
-—
+---
 
 ### Core Skills
 
 | Area | Tools |
-|——|-——|
+|------|-------|
 | Business Intelligence | Power BI, DAX, Data Modeling |
 | Data Analysis | Excel, SQL, Python |
 | Visualization | Dashboard Design, KPI Reporting |
